@@ -1,4 +1,4 @@
-📊 Bank Marketing Analysis using Ensemble Machine Learning
+# 📊 Bank Marketing Analysis using Ensemble Machine Learning
 📌 Project Overview
 
 This project focuses on analyzing a real-world Bank Marketing Dataset to predict whether a customer will subscribe to a term deposit.
@@ -8,7 +8,7 @@ The project is developed as part of a Machine Learning assignment on Complex Com
 
 ComplexComputingProblem
 
-🎯 Objectives
+## 🎯 Objectives
 
 Handle missing and noisy data
 
@@ -20,14 +20,14 @@ Apply ensemble learning techniques
 
 Evaluate models using Accuracy, Precision, Recall, and F1-score
 
-📂 Project Files
+## 📂 Project Files
 ├── Bank_Marketing_Analysis_ML_Assignment.ipynb   # Jupyter Notebook (Main Code)
 ├── bank-full.csv                                # Dataset
 ├── Assignment Report.docx                       # Detailed Report
 ├── ComplexComputingProblem.pdf                  # Assignment Description
 └── README.md                                    # Project Documentation
 
-🛠️ Tools & Libraries Used
+## 🛠️ Tools & Libraries Used
 
 Python
 
@@ -37,7 +37,7 @@ Matplotlib – Visualization
 
 Scikit-learn – Machine Learning models & preprocessing
 
-🧹 Data Preprocessing
+## 🧹 Data Preprocessing
 
 Loaded dataset containing 41,188 records
 
@@ -55,7 +55,7 @@ Created new feature:
 
 balance_per_age = balance / (age + 1)
 
-🤖 Machine Learning Models
+## 🤖 Machine Learning Models
 Baseline Models
 
 Decision Tree Classifier
@@ -74,7 +74,7 @@ AdaBoost Classifier
 
 Voting Classifier (Hard Voting)
 
-📈 Model Evaluation
+## 📈 Model Evaluation
 
 Each model was evaluated using:
 
@@ -88,7 +88,7 @@ F1-score
 
 📊 Comparative bar charts were generated to visualize model performance.
 
-🏆 Results
+## 🏆 Results
 
 Ensemble models outperformed individual classifiers
 
@@ -100,7 +100,7 @@ Ensemble methods provided better robustness against noisy data
 
 Assignment Report
 
-✅ Conclusion
+## ✅ Conclusion
 
 Real-world datasets require careful preprocessing
 
@@ -110,7 +110,7 @@ Removing irrelevant features prevents misleading results
 
 The approach is effective for marketing campaign prediction
 
-🚀 How to Run the Project
+## 🚀 How to Run the Project
 
 Clone this repository
 
@@ -124,7 +124,7 @@ jupyter notebook
 
 Run Bank_Marketing_Analysis_ML_Assignment.ipynb
 
-👤 Author
+## 👤 Author
 
 Muhammad Sami
 Roll No: 22F-BSAI-43
